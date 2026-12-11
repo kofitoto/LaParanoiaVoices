@@ -1,0 +1,10 @@
+{
+  "version": "v1",
+  "generatedAt": "2026-12-11T21:07:26.424397+00:00",
+  "voices": {
+    "male": "es-ES-AlvaroNeural",
+    "female": "es-ES-ElviraNeural"
+  },
+  "bundledClipsCount": 8,
+  "remoteClipsPerVoice": 820
+}
